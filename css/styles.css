@@ -1,0 +1,312 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+.wrapper{
+    width: 100vw; 
+    height: 100%;
+    background-color: rgb(228, 100, 80);
+}
+.spacer{
+    width: 100vw; 
+    height: 4vh;
+}
+.header{ 
+    width: 80vw; 
+    margin: 0 auto; 
+    height: 20vh; 
+    border-radius: 15px;
+}
+.logo{
+    margin: 1vh 1vw; 
+    float: left;
+}
+.logo img{
+    width: 10vw;
+    height: 14vh;
+}
+.nav{
+    width: 50vw;  
+    margin: 1vh 1vw; 
+    float: right; 
+}
+.nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 3vh 2vw
+}
+.nav ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+}
+.nav ul li a:hover{
+    color: black;
+    text-shadow: -.1em .1em .1em white;
+}
+.cta-large,
+.cta-about-large,
+.box-4col,
+.become-member,
+.volunteer,
+.contact{
+    width: 80vw; 
+    margin: 0 auto;
+}
+.cta-large img{
+    width: 80vw;
+    height: 60vh;
+    border-radius: 10px;
+}
+.cta-col1,
+.cta-col3{ 
+    display: inline-grid;
+}
+.cta-col1 img{
+    width: 25vw;
+    height: 40vh;
+    border-radius: 15px;
+}
+.cta-col1 a:hover{
+    color: blue;
+    font-size: 1.15em;
+}
+.cta-col2{
+    display: inline-grid;
+    margin: 0 2vw; 
+}
+.cta-col2 img{
+    width: 25vw;
+    height: 40vh;
+    border-radius: 15px;
+}
+.cta-col1 a,
+.cta-col2 a,
+.cta-col3 a{
+    width: 25vw;
+    text-decoration: none;
+    text-align: center;
+    padding: 1.2em;
+    margin-top: 3vh;
+    background-color: beige;
+    border-radius: 15px;
+    color: black;
+}
+.cta-col2 a:hover{
+    color: blue;
+    font-size: 1.15em;
+}
+.cta-col3 img{
+    width: 25vw;
+    height: 40vh;
+    border-radius: 15px;
+}
+.cta-col3 a:hover{
+    color: blue;
+    font-size: 1.15em;
+}
+.footer{
+    width: 80vw; 
+    background-color: rgb(216, 210, 210); 
+    border-radius: 15px; 
+    margin: 0 auto;
+}
+.nav-footer{
+    width: 20vw;
+    margin-left: 22vw;
+    float: left;
+}
+.nav-footer ul li, 
+.social-media ul li{
+    margin: 1vh;
+}
+.nav-footer ul li a, 
+.social-media ul li a{
+    text-decoration: none;
+    color: black;
+}
+.nav-footer ul li a:hover,
+.social-media ul li a:hover{
+    color: white;
+    text-shadow: .1em .1em .3em black;
+}
+.social-media{
+    width: 20vw;
+    float: right; 
+}
+h2{
+    width: 80vw;
+    margin: 0 auto 2em;
+    color: white;
+}
+.cta-about-large img{
+    float: right;
+    margin: 0 auto;
+    width: 25vw;
+    height: 25vh;
+    border-radius: 2px;
+}
+.cta-about-large p{
+    float: left;
+    width: 50vw;
+    margin: 0 auto;
+    color: white;
+    font-size: 1.2em;
+}
+.cta-3col{
+    width: 80vw;
+    height: 70vh;
+    margin: 2vh auto;
+}
+.cta-col1-about,
+.cta-col3-about{
+    width: 20vw;
+    padding: 1em;
+    color: white;
+    margin-top: 4vh;
+    margin-left: 2vw;
+    border: 4px solid black;
+    border-radius: 15px;
+    display: inline-grid;
+    background-color: blue;
+    transition: transform 0.3s ease;
+}
+.cta-col2-about{
+    margin: 0 6vw;
+    width: 20vw;
+    padding: 1em;
+    color: white;
+    border: 4px solid black;
+    border-radius: 15px;
+    display: inline-grid;
+    background-color: blue;
+}
+.cta-col1-about:hover,
+.cta-col2-about:hover,
+.cta-col3-about:hover{
+    height: auto;
+    transform: scale(1.05);
+}
+.cta-col1-about h3,
+.cta-col2-about h3,
+.cta-col3-about h3{
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    text-align: center;
+    font-size: 1.3em;
+} 
+.cta-col1-about p,
+.cta-col2-about p,
+.cta-col3-about p{
+    width: 17vw;
+    letter-spacing: .1vw;
+    text-align: center;
+}
+.col1,
+.col2,
+.col3,
+.col4{
+    display: inline-flex;
+    margin: 2vh 0;
+    background-color: white;
+}
+.col1 img, .col1 .col-content,
+.col2 img, .col2 .col-content,
+.col3 img, .col3 .col-content,
+.col4 img, .col4 .col-content{
+    width: 35vw;
+}
+.col1 h3,
+.col2 h3,
+.col3 h3,
+.col4 h3{
+    text-align: center;
+    margin-top: 2vh;
+}
+.col1 p,
+.col2 p,
+.col3 p,
+.col4 p{
+    padding: 2em;
+}
+.become-member{
+    list-style-position: inside;
+    height: auto;
+}
+.why-col, .where-col{
+    width: 37vw;
+    float: left;
+    margin-right: 2vw;
+    margin-left: 1vw;
+    padding: 2em;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+.why-col h3,
+.where-col h3{
+    text-align: center;
+    margin-bottom: 3vh;
+}
+.volunteer{
+    margin-bottom: 2vh;
+    height: auto;
+}
+.volunteer-buttons{
+    display: inline-flex;
+}
+.volunteer-buttons a{
+    padding: 2em;
+    margin: auto 3vw;
+    border: 2px solid white;
+    border-radius: 15px;
+    text-decoration: none;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+.volunteer-buttons a:hover{
+    background-color: blue;
+}
+.contact-form,
+.contact-details{
+    float: left;
+    color: white;
+    margin: 0 2em;
+}
+.contact-form h3,
+.contact-details h3{
+    font-size: 1.3em;
+    margin-bottom: 2vh;
+}
+.contact-details p{
+    margin-bottom: 2vh;
+}
+.contact-form{
+    width: 60vw;
+}
+label{
+    display: block;
+    margin: 1em 0;
+}
+input, textarea{
+    width: 100%;
+    padding: 0.6em;
+    margin-bottom: 1em;
+    border: 1px solid rgb(216, 210, 210);
+    border-radius: 5px;
+}
+.contact-form button{
+    display: block;
+    margin: 0 auto;
+    padding: 1em 2em;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+}
+.contact-form button:hover{
+    cursor: pointer;
+    background-color: rgb(0,0, 255, 0.8);
+}
